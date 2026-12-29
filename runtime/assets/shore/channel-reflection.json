@@ -1,0 +1,256 @@
+{
+  "schema": "rainlight.fixed-eye-channel.v2",
+  "field": "channel-reflection.png",
+  "field_sha256": "3ff36d613acc9f0df0d4a70819ab69fd1a2093d098c431c6552133815aa08cc8",
+  "size": [
+    320,
+    768
+  ],
+  "bounds": [
+    -34.0,
+    180.0,
+    76.0,
+    720.0
+  ],
+  "eye_blender": [
+    0.0,
+    -2.799999952316284,
+    1.6200000047683716
+  ],
+  "eye_godot": [
+    0.0,
+    1.6200000047683716,
+    2.799999952316284
+  ],
+  "reflector_names": [
+    "CliffLandscape",
+    "CliffRock_BeddingLedges",
+    "Stoneforest_KeyedButtresses",
+    "Stoneforest_LandingBedrock",
+    "Stoneforest_LandingRetaining",
+    "ValleyStoneBridge_ThreeOpenArches",
+    "Stoneforest_UpperBankShoulders",
+    "Stoneforest_UpperBankMasonry",
+    "Stoneforest_KarstPillar_01",
+    "Stoneforest_KarstPillar_02",
+    "Stoneforest_BackreachTalus",
+    "ForestedDistanceRidge_00",
+    "Stoneforest_RearEscarpment",
+    "Stoneforest_GullyShoulder",
+    "Stoneforest_BridgePoolShelves",
+    "Stoneforest_HighFace",
+    "Stoneforest_TerraceSeamRock",
+    "Stoneforest_TerraceSeamReturns",
+    "Stoneforest_House06_TileRoof",
+    "Stoneforest_House06_EaveTimber",
+    "Stoneforest_House06_EndWall",
+    "Stoneforest_StairShelfRock",
+    "Stoneforest_StairShelfBeds",
+    "Stoneforest_TerraceSpur"
+  ],
+  "dominant_ray_hits": {
+    "CliffLandscape": 20018,
+    "Stoneforest_GullyShoulder": 910,
+    "Stoneforest_KeyedButtresses": 6777,
+    "Stoneforest_RearEscarpment": 11720,
+    "Stoneforest_BackreachTalus": 7574,
+    "ValleyStoneBridge_ThreeOpenArches": 1248,
+    "ForestedDistanceRidge_00": 1390,
+    "Stoneforest_BridgePoolShelves": 4283
+  },
+  "texels": {
+    "water_texels": 125560,
+    "reflected_texels": 57783
+  },
+  "source_evaluated_sha256": "f05bde60aa1061203f9464330c06532df90bd3c8c6f203366997ca17df376144",
+  "reflection_samples_per_water_texel": 5,
+  "water_triangles": [
+    1800,
+    2141
+  ],
+  "water_height_range": [
+    -35.27584457397461,
+    -35.224124908447266
+  ],
+  "channels": [
+    "reflected rock coverage",
+    "premultiplied value family",
+    "premultiplied encoded normal X",
+    "premultiplied far-rock coverage"
+  ],
+  "glb_sha256": "1b4762df5954c9de3b1339a0afbf44af41e1454c28c34ee9b39d61802cb68541",
+  "blend_sha256": "5a076c7779284024eb9cb4d71eb7c168dedd4b568d3df03b0208a7df551f778f",
+  "passed": true,
+  "terminal_blend_station_m": [
+    425,
+    485
+  ],
+  "terminal_ray_field_sha256": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+  "inherited_field_sha256": "6b9c921196997e119dbac16d66e5a1e8c9e51f26eb892ad09681796f128c47d5",
+  "cutbank_outside_ray_domain": {
+    "last_rock_station": 172.0,
+    "first_atlas_station": 180.0
+  },
+  "high_face_local_trace": {
+    "before": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "after": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "texels": 0,
+    "last_possible_station": 266.0
+  },
+  "terrace_seam_local_trace": {
+    "before": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "after": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "texels": 0,
+    "last_possible_station": 259.3999938964844
+  },
+  "eave_local_trace": {
+    "before": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "after": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "texels": 0,
+    "last_possible_station": 217.6750030517578
+  },
+  "stair_shelf_local_trace": {
+    "before": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "after": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "texels": 0,
+    "last_possible_station": 218.14999389648438
+  },
+  "terrace_spur_local_trace": {
+    "before": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "after": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "texels": 0,
+    "last_possible_station": 223.5
+  },
+  "far_rock_coverage": {
+    "owners": [
+      "CliffLandscape",
+      "Stoneforest_KarstPillar_01",
+      "Stoneforest_KarstPillar_02"
+    ],
+    "travel_fade_m": [
+      54,
+      145
+    ],
+    "texels": 7070,
+    "maximum": 210,
+    "witness_range_m": [
+      284.53125,
+      424.21875
+    ],
+    "predecessor_sha256": "9ea304c9964d696d544291b8b2acdabc81478ba9eb510cf5e8049e3be156a121",
+    "replay_field_sha256": "6b9c921196997e119dbac16d66e5a1e8c9e51f26eb892ad09681796f128c47d5",
+    "replay_blend_sha256": "78c4fbfda19970ac766b7cb2bb811f6132739fd2fadc1e186d76f66e7d66c6a1"
+  },
+  "shutter_house_witness": {
+    "trace_sha256": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "changed_texels": 0
+  },
+  "cleft_ledges_local_trace": {
+    "before": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "after": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "texels": 0
+  },
+  "arch_current": {
+    "owner": "ValleyStoneBridge_ThreeOpenArches",
+    "water_window_m": [
+      321.0,
+      340.0,
+      386.0,
+      407.0
+    ],
+    "hit_z_fade_m": [
+      -31.15,
+      -29.1
+    ],
+    "peak_attenuation": 0.5,
+    "altered_texels": 2022,
+    "changed_stations_m": [
+      334.21875,
+      378.28125
+    ],
+    "weighted_trace_counts": {
+      "reduced": 4404,
+      "pier": 1906,
+      "other": 193928,
+      "upper": 4024
+    },
+    "predecessor_sha256": "751e3fb4b0c43146992a49651b527a145a7bf00f25777eada63f61e488011278",
+    "replay_sha256": "6b9c921196997e119dbac16d66e5a1e8c9e51f26eb892ad09681796f128c47d5",
+    "donor_blend_sha256": "78c4fbfda19970ac766b7cb2bb811f6132739fd2fadc1e186d76f66e7d66c6a1",
+    "filtered_donor_sha256": "9e733ced50caee8944cbcb1775dffff1e510ac8f2406796df02f1102a195f6c0"
+  },
+  "shoulder_beds_local_trace": {
+    "before": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "after": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "texels": 0
+  },
+  "scree_garden_local_trace": {
+    "before": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "after": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "texels": 0
+  },
+  "fault_ribs_local_trace": {
+    "before": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "after": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "texels": 0
+  },
+  "wooded_saddle_local_trace": {
+    "before": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "after": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "texels": 0
+  },
+  "split_roofs_witness": {
+    "trace_sha256": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "changed_texels": 0
+  },
+  "runneled_bank_local_trace": {
+    "before": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "after": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "texels": 0
+  },
+  "river_ribs_local_trace": {
+    "before": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "after": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "texels": 0
+  },
+  "split_buttresses_local_trace": {
+    "before": "4fc0dca4b9b89aaa30950a0a29e356371124cca7f1b235643e938f7474d10eff",
+    "after": "f86be5a92a1b5c28777e8039fb964c129efaf92e5c4ac3c8cae8a57c2a9ba6da",
+    "texels": 134,
+    "stations_m": [
+      180.46875,
+      203.90625
+    ],
+    "predecessor_sha256": "af6f7b1a6761c05b7fdd53fb188bd61348a8166d7421dabca0ba33fb75f6b867",
+    "field_sha256": "25ce9c431465b348de15a216f021f4304ac54853366acedcfae875c6b7f1e253"
+  },
+  "terrace_wall_local_trace": {
+    "before": "f86be5a92a1b5c28777e8039fb964c129efaf92e5c4ac3c8cae8a57c2a9ba6da",
+    "after": "f86be5a92a1b5c28777e8039fb964c129efaf92e5c4ac3c8cae8a57c2a9ba6da",
+    "texels": 0
+  },
+  "shelf_junction_trace": {
+    "before": "f86be5a92a1b5c28777e8039fb964c129efaf92e5c4ac3c8cae8a57c2a9ba6da",
+    "after": "89da549ebdc8f7ab4cd1cf16a5b6b7a7741a44a703191d4a54c213dbf3a87dba",
+    "texels": 349
+  },
+  "jointed_shore_trace": {
+    "before": "89da549ebdc8f7ab4cd1cf16a5b6b7a7741a44a703191d4a54c213dbf3a87dba",
+    "after": "55935c1ae7fbff6215c644a74947ab79800125e5138d3c3ea9404fea3a4a70c8",
+    "texels": 593,
+    "unattributed_texels_retained": 17
+  },
+  "terrace_rock_trace": {
+    "before": "55935c1ae7fbff6215c644a74947ab79800125e5138d3c3ea9404fea3a4a70c8",
+    "after": "55935c1ae7fbff6215c644a74947ab79800125e5138d3c3ea9404fea3a4a70c8",
+    "texels": 0,
+    "unattributed_or_tagged_retained": 0,
+    "excluded_cutbank_scope_texels": 0
+  },
+  "planted_ledge_local_trace": {
+    "before": "55935c1ae7fbff6215c644a74947ab79800125e5138d3c3ea9404fea3a4a70c8",
+    "after": "55935c1ae7fbff6215c644a74947ab79800125e5138d3c3ea9404fea3a4a70c8",
+    "owned_texels": 0,
+    "unattributed_retained": 0
+  }
+}

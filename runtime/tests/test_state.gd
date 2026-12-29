@@ -1,0 +1,37 @@
+extends SceneTree
+
+func _initialize() -> void:
+	var path := "res://demo_state.gd"
+	if not FileAccess.file_exists(path):
+		printerr("FAIL: controller state implementation is absent")
+		quit(1)
+		return
+	var state = load(path).new()
+	assert(state.snapshot().source == "local_demo")
+	assert(state.media.track == 0 and not state.media.playing)
+	state.command("next")
+	assert(state.media.track == 1 and not state.media.playing)
+	state.command("previous")
+	state.command("previous")
+	assert(state.media.track == 2)
+	state.command("play_pause")
+	assert(state.media.playing)
+	state.set_volume(9.0)
+	assert(is_equal_approx(state.media.volume, 1.0))
+	state.set_volume(-3.0)
+	assert(is_zero_approx(state.media.volume))
+	state.set_volume(NAN)
+	assert(is_zero_approx(state.media.volume))
+	state.set_hour(25.5)
+	assert(is_equal_approx(state.visual.hour, 1.5))
+	state.set_preset("RAIN")
+	assert(state.visual.rain > 0.0 and state.visual.wetness > 0.0)
+	state.set_preset("CLEAR")
+	assert(is_zero_approx(state.visual.rain) and is_zero_approx(state.visual.wetness))
+	state.set_preset("OVERCAST")
+	assert(state.visual.cloud > 0.5 and is_zero_approx(state.visual.rain))
+	state.set_preset("invalid")
+	assert(state.visual.preset == "OVERCAST")
+	assert(state.media.track == 2 and state.media.playing)
+	print("PASS: local state commands, independent media, finite clamps, hour wrapping, presets")
+	quit(0)

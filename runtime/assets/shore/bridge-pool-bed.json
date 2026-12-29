@@ -1,0 +1,30 @@
+{
+  "schema": "rainlight.bridge-pools-bed.v1",
+  "node": "Stoneforest_BridgePoolShelves",
+  "field": "bridge-pool-bed.png",
+  "bounds": [
+    0.0,
+    486.0,
+    34.0,
+    48.0
+  ],
+  "size": [
+    272,
+    384
+  ],
+  "depth_scale_m": 0.84,
+  "depth_range_m": [
+    0.012020111083984375,
+    0.8387832641601562
+  ],
+  "stone_texels": 14698,
+  "bed_texels": 75237,
+  "channels": [
+    "premultiplied water-to-stone depth",
+    "premultiplied mineral and geometric slope value",
+    "premultiplier/reach coverage"
+  ],
+  "glb_sha256": "1b4762df5954c9de3b1339a0afbf44af41e1454c28c34ee9b39d61802cb68541",
+  "blend_sha256": "5a076c7779284024eb9cb4d71eb7c168dedd4b568d3df03b0208a7df551f778f",
+  "field_sha256": "f4ba0df8faafa113c9f507b7ae2f51c3da869f52c1d34c7ec2e7ea23682494d7"
+}

@@ -1,0 +1,77 @@
+{
+  "source_blend_sha256": "81d44c46f24e0134b0085f6c6da9cc2898d3e4ac56953a919bc880d7d1d4d3f6",
+  "source_glb_sha256": "e19a4b3a9037aaf51228a5a3e6b06bbbc8846a9ca0f2e835e6a63d8db1ec3cef",
+  "shore": {
+    "size": [
+      192,
+      768
+    ],
+    "sha256": "3a211ff0ba9c95cc4c7fdc992c7cbb119af30e3b9b31ecfa4df2f6919c4feb00",
+    "channel_range": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        255,
+        255,
+        255
+      ]
+    ]
+  },
+  "stone": {
+    "size": [
+      256,
+      256
+    ],
+    "sha256": "0d051a0195067d1b4ccb05edf430f708ab7e7dbf8eff64a6c9d6e58baabb9f2b",
+    "channel_range": [
+      [
+        0,
+        12,
+        0
+      ],
+      [
+        255,
+        244,
+        255
+      ]
+    ]
+  },
+  "ripple": {
+    "size": [
+      256,
+      256
+    ],
+    "sha256": "9f4a52be09e1a1b0a7a6d81cd076e421acfa872a050bd093c7eaa15b763fd21e",
+    "channel_range": [
+      [
+        0,
+        15,
+        51
+      ],
+      [
+        253,
+        240,
+        254
+      ]
+    ]
+  },
+  "river_field": {
+    "world_bounds": [
+      -48.0,
+      -944.0,
+      48.0,
+      -44.0
+    ],
+    "wet_samples": 51936,
+    "depth_range_m": [
+      0.06802523395464277,
+      0.72
+    ],
+    "depth_scale_m": 0.72,
+    "bank_distance_scale_m": 4.5,
+    "rows": 151
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "bounds": [
+    -25.0,
+    47.0,
+    63.0,
+    302.0
+  ],
+  "size": [
+    640,
+    1200
+  ],
+  "depth_scale_m": 0.85,
+  "depth_range_m": [
+    0.03466796875,
+    0.6054000854492188
+  ],
+  "bed_texels": 285336,
+  "stone_texels": 24542,
+  "authored_stones": 165,
+  "triangles": 32417,
+  "node": "Stoneforest_RiverbedShelves",
+  "field": "riverbed-field.png",
+  "coordinates": "Godot world X, -Z, aligned to Blender X,Y; texel .r depth / .g mineral and facet tone / .b reach coverage",
+  "field_sha256": "ee4bf13103d5080ca0de2f442b09e1aa7c21dec9397b335a585811d0a2c877c1",
+  "passed": true,
+  "blend_sha256": "5a076c7779284024eb9cb4d71eb7c168dedd4b568d3df03b0208a7df551f778f",
+  "glb_sha256": "1b4762df5954c9de3b1339a0afbf44af41e1454c28c34ee9b39d61802cb68541",
+  "protected_transforms": 522,
+  "protected_meshes": [
+    "RiverSurface",
+    "RiverShoreAprons",
+    "CliffLandscape",
+    "CliffRock_BeddingLedges",
+    "RecordDisc",
+    "PlayerDeck",
+    "ButtonPrevious",
+    "ButtonPlayPause",
+    "ButtonNext",
+    "VolumeRail",
+    "VolumeHandle",
+    "ValleyStoneBridge_ThreeOpenArches"
+  ],
+  "predecessor_hashes": {
+    "assets/rainlight-cafe-stoneforest-weather.blend": "71d37f7fa7bf6ee462722a62f5121757bce1c96ddba5d7b4bea09d9ee3e41abb",
+    "lookdev/stoneforest-weather-runtime/assets/rainlight-cafe.glb": "bdb7c938c3c130ffb882b588f529fefbc9fb22483287196ddd0dc7de47240f76",
+    "lookdev/stoneforest-weather-runtime/assets/forest/manifest.json": "b69ed8ad5ee4181bb174dbf0202a23e491ded416cf53bff2f38b08b373962e2c",
+    "lookdev/stoneforest-weather-runtime/assets/shore/shore_contact.png": "05514ea94e1426ced548170d6bd64b15913bc585f13833fbb9b8a7fce994ae67",
+    "lookdev/stoneforest-weather-runtime/assets/shore/shore_facets.png": "2796d449fac8de3b6e5513a8edcde658ccbab6704a3f9d728c77b7acda2cbf7a",
+    "lookdev/stoneforest-weather-runtime/assets/shore/shore_horizon.png": "551afce1a9677dc36168da819d73f01ae5c0a85452e8cb71014f25303218990d",
+    "lookdev/stoneforest-weather-runtime/assets/shore/shore_water.json": "172b428908fbc1346b981d8f8f5932d7476d5a451c2f1fff110ac72fe060b45a"
+  },
+  "cutbank_visible_texels": 295,
+  "cutbank_occluded_texels": 7026,
+  "limestone_shallows": {
+    "edited_texels": 6063,
+    "eligible_hit_columns": 6077,
+    "xy_bounds": [
+      14.336837768554688,
+      24.416507720947266,
+      144.8040008544922,
+      228.46800231933594
+    ],
+    "depth_range_m": [
+      0.048763275146484375,
+      0.5532302856445312
+    ],
+    "depth_below_0_16_m": 3533,
+    "max_lift_m": 0.4600830078125
+  },
+  "shelf_junction": {
+    "texels": 465,
+    "depth_range_m": [
+      0.0519256591796875,
+      0.5524711608886719
+    ],
+    "xy_bounds": [
+      14.347728729248047,
+      23.673404693603516,
+      187.6320037841797,
+      228.46800231933594
+    ]
+  },
+  "jointed_shore": {
+    "texels": 1945,
+    "depth_range_m": [
+      0.0910186767578125,
+      0.5566024780273438
+    ],
+    "xy_bounds": [
+      15.116092681884766,
+      24.10059928894043,
+      173.68800354003906,
+      238.42799377441406
+    ]
+  }
+}

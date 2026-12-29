@@ -1,0 +1,7 @@
+# Preserve baked asset and source hashes even on a Windows checkout.
+* -text
+*.blend binary
+*.glb binary
+*.png binary
+*.jpg binary
+*.mp4 binary

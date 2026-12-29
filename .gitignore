@@ -1,0 +1,13 @@
+.DS_Store
+.godot/
+__pycache__/
+*.pyc
+*.blend[0-9]*
+*.log
+reports/
+export_credentials.cfg
+.env
+.env.*
+*.exe
+*.pck
+*.zip
